@@ -1,0 +1,6 @@
+node_modules/
+public/file/*
+data/*.json
+data/*.db
+.DS_Store
+.env
